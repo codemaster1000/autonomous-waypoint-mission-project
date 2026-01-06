@@ -1,0 +1,20 @@
+{
+  "connection": {
+    "connection_string": "udp://:14540",
+    "system_address": 1,
+    "component_id": 1,
+    "timeout": 30.0
+  },
+  "flight_parameters": {
+    "default_takeoff_altitude": 10.0,
+    "max_speed": 15.0,
+    "default_waypoint_speed": 5.0,
+    "waypoint_acceptance_radius": 1.0,
+    "default_hold_time": 0.0
+  },
+  "comments": {
+    "connection_string": "Format: udp://[bind_host]:[bind_port] for SITL, or serial://[port]:[baudrate] for physical drone",
+    "example_physical": "serial:///dev/ttyACM0:57600",
+    "example_sitl": "udp://:14540"
+  }
+}

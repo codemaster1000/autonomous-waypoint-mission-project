@@ -1,0 +1,59 @@
+{
+  "battery_thresholds": {
+    "warning_percent": 30.0,
+    "critical_percent": 15.0
+  },
+  "geofence": {
+    "enabled": true,
+    "type": "circular",
+    "center": {
+      "latitude": 47.397742,
+      "longitude": 8.545594,
+      "altitude": 488.0,
+      "comment": "PX4 SITL default location (Zurich)"
+    },
+    "radius": 500.0,
+    "max_altitude": 120.0,
+    "min_altitude": 0.0,
+    "warning_buffer": 50.0
+  },
+  "no_fly_zones": {
+    "enabled": true,
+    "zones": [
+      {
+        "name": "Example_Airport",
+        "description": "Simulated airport restricted area",
+        "type": "circular",
+        "center": {
+          "latitude": 47.400000,
+          "longitude": 8.550000,
+          "altitude": 488.0
+        },
+        "radius": 100.0,
+        "severity": "high"
+      },
+      {
+        "name": "Example_Building",
+        "description": "Restricted building area",
+        "type": "circular",
+        "center": {
+          "latitude": 47.395000,
+          "longitude": 8.540000,
+          "altitude": 488.0
+        },
+        "radius": 50.0,
+        "severity": "medium"
+      }
+    ]
+  },
+  "auto_actions": {
+    "enable_auto_rtl": true,
+    "rtl_on_low_battery": true,
+    "rtl_on_geofence_breach": true,
+    "rtl_on_no_fly_zone_breach": true
+  },
+  "monitoring": {
+    "telemetry_update_rate": 1.0,
+    "safety_check_interval": 1.0
+  }
+}

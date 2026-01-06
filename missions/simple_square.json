@@ -1,0 +1,51 @@
+{
+  "mission_name": "Simple Square Pattern",
+  "description": "Fly in a square pattern around home position",
+  "home_position": {
+    "latitude": 47.397742,
+    "longitude": 8.545594,
+    "altitude": 488.0,
+    "comment": "PX4 SITL default location"
+  },
+  "takeoff_altitude": 15.0,
+  "waypoints": [
+    {
+      "latitude": 47.398742,
+      "longitude": 8.545594,
+      "altitude": 15.0,
+      "speed": 5.0,
+      "hold_time": 2.0,
+      "acceptance_radius": 1.0,
+      "comment": "North 100m"
+    },
+    {
+      "latitude": 47.398742,
+      "longitude": 8.547594,
+      "altitude": 15.0,
+      "speed": 5.0,
+      "hold_time": 2.0,
+      "acceptance_radius": 1.0,
+      "comment": "East 100m"
+    },
+    {
+      "latitude": 47.397742,
+      "longitude": 8.547594,
+      "altitude": 15.0,
+      "speed": 5.0,
+      "hold_time": 2.0,
+      "acceptance_radius": 1.0,
+      "comment": "South 100m"
+    },
+    {
+      "latitude": 47.397742,
+      "longitude": 8.545594,
+      "altitude": 15.0,
+      "speed": 5.0,
+      "hold_time": 2.0,
+      "acceptance_radius": 1.0,
+      "comment": "Back to start"
+    }
+  ],
+  "auto_land": true,
+  "auto_rtl_on_completion": true
+}

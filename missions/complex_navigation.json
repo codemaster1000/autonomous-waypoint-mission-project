@@ -1,0 +1,68 @@
+{
+  "mission_name": "Complex Navigation Test",
+  "description": "Multi-altitude waypoint mission with varying speeds",
+  "home_position": {
+    "latitude": 47.397742,
+    "longitude": 8.545594,
+    "altitude": 488.0
+  },
+  "takeoff_altitude": 20.0,
+  "waypoints": [
+    {
+      "latitude": 47.399000,
+      "longitude": 8.546000,
+      "altitude": 20.0,
+      "speed": 5.0,
+      "hold_time": 3.0,
+      "acceptance_radius": 1.5,
+      "comment": "Point 1: Hold position"
+    },
+    {
+      "latitude": 47.399500,
+      "longitude": 8.547500,
+      "altitude": 25.0,
+      "speed": 7.0,
+      "hold_time": 0.0,
+      "acceptance_radius": 1.0,
+      "comment": "Point 2: Climb and speed up"
+    },
+    {
+      "latitude": 47.398500,
+      "longitude": 8.548500,
+      "altitude": 30.0,
+      "speed": 10.0,
+      "hold_time": 0.0,
+      "acceptance_radius": 2.0,
+      "comment": "Point 3: High altitude fast pass"
+    },
+    {
+      "latitude": 47.397000,
+      "longitude": 8.547000,
+      "altitude": 25.0,
+      "speed": 5.0,
+      "hold_time": 5.0,
+      "acceptance_radius": 1.0,
+      "comment": "Point 4: Descend and observe"
+    },
+    {
+      "latitude": 47.396500,
+      "longitude": 8.545000,
+      "altitude": 15.0,
+      "speed": 3.0,
+      "hold_time": 2.0,
+      "acceptance_radius": 1.0,
+      "comment": "Point 5: Low altitude slow approach"
+    },
+    {
+      "latitude": 47.397742,
+      "longitude": 8.545594,
+      "altitude": 10.0,
+      "speed": 3.0,
+      "hold_time": 0.0,
+      "acceptance_radius": 1.0,
+      "comment": "Point 6: Return to home area"
+    }
+  ],
+  "auto_land": true,
+  "auto_rtl_on_completion": true
+}
